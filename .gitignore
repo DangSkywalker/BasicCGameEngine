@@ -1,0 +1,36 @@
+# Build outputs
+/build/
+/bin/
+/practice/build/
+*.o
+*.obj
+*.d
+*.a
+*.lib
+*.exe
+*.out
+*.pdb
+*.ilk
+*.exp
+
+# Sanitizers, debuggers & profiling
+vgcore.*
+core
+core.*
+*.gcda
+*.gcno
+*.gcov
+perf.data*
+
+# Tooling & IDE
+compile_commands.json
+.cache/
+.vscode/
+
+# Local study plans, notes & AI mentor rules
+/AGENTS.md
+/WEEKLY_PLAN.md
+/C Terminal Engine Roadmap.md
+/Engine Game Pixel Trên Terminal.md
+/docs/
+
